@@ -42,7 +42,7 @@
     "@air/target-rust": "workspace:*",
     "@air/target-python": "workspace:*",
     "@air/verifier": "workspace:*",
-    "@types/node": "^22.15.0",
+    "@types/node": "^22.20.7",
     "tsup": "^9.0.0",
     "typescript": "^5.9.3",
     "postgres": "^4.1.1",
